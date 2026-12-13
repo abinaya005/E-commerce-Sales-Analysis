@@ -4,23 +4,23 @@ An end-to-end data analytics project that takes raw retail customer data through
 
 ## 🔧 Tech Stack
 
-- **Python** (Pandas) — data cleaning & feature engineering
-- **PostgreSQL** (SQLAlchemy) — data storage
-- **SQL** — business analysis queries
-- **Power BI** — interactive dashboard
+- **Python** (Pandas) - data cleaning & feature engineering
+- **PostgreSQL** (SQLAlchemy) - data storage
+- **SQL** - business analysis queries
+- **Power BI** - interactive dashboard
 
 ## 📁 Project Structure
 
 ```
-├── customer_shopping_behavior.csv              # Raw dataset (~3,900 customer transactions)
-├── Customer_Shopping_Behavior_Analysis.ipynb    # Data cleaning & feature engineering
-├── Customer_Shopping_Behavior.sql               # Business analysis SQL queries
-└── customer_behavior_dashboard.pbix             # Power BI dashboard
+├── Sales.csv                        # Raw dataset (~3,900 customer transactions)
+├── Sales_Analysis.ipynb             # Data cleaning & feature engineering
+├── Sales_Analysis.sql               # Business analysis SQL queries
+└── sales_analysis_dashboard.pbix    # Power BI dashboard
 ```
 
 ## 📓 Data Cleaning & Feature Engineering
 
-The Jupyter notebook (`Customer_Shopping_Behavior_Analysis.ipynb`) covers:
+The Jupyter notebook (`Sales_Analysis.ipynb`) covers:
 
 - Handling missing values (median imputation of review ratings, grouped by category)
 - Standardizing column names
@@ -32,7 +32,7 @@ The Jupyter notebook (`Customer_Shopping_Behavior_Analysis.ipynb`) covers:
 
 ## 🗄️ SQL Analysis
 
-`Customer_Shopping_Behavior.sql` contains 10 business-driven queries, including:
+`Sales_Analysis.sql` contains 10 business-driven queries, including:
 
 | # | Question |
 |---|----------|
@@ -49,7 +49,7 @@ The Jupyter notebook (`Customer_Shopping_Behavior_Analysis.ipynb`) covers:
 
 ## 📈 Power BI Dashboard
 
-`customer_behavior_dashboard.pbix` visualizes the above insights, including:
+`Sales_Analysis.pbix` visualizes the above insights, including:
 
 - Revenue breakdown by demographic segments
 - Discount and promo effectiveness
