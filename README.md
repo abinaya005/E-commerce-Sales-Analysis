@@ -64,8 +64,3 @@ The Jupyter notebook (`Customer_Shopping_Behavior_Analysis.ipynb`) covers:
 - Customer loyalty tiers based on purchase history
 - Best-performing products and categories
 - Correlation between subscription status and spending
-
-## 👤 Author
-
-**Abishek Prabakaran**
-[LinkedIn](https://www.linkedin.com/in/abishek-p-84b376268/)
