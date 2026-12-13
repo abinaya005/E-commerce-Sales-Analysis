@@ -1,4 +1,4 @@
-# 📊 Customer Shopping Behavior Analysis & Dashboard
+# 📊 E-Commerce_Sales_Analysis & Dashboard
 
 An end-to-end data analytics project that takes raw retail customer data through cleaning, transformation, SQL-based business analysis, and an interactive Power BI dashboard.
 
